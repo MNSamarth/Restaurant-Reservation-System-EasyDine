@@ -1,0 +1,4 @@
+# This project runs on PHP, not Python. Listed here for environment clarity.
+php>=8.0
+ext-mysqli
+mysql-server (for local dev)
